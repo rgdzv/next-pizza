@@ -22,6 +22,7 @@ export const useDialog = (options: UseDialogOptions = {}): UseDialogResult => {
     const openDialog = useCallback(() => {
         setIsDialogOpen(true)
     }, [])
+
     const closeDialog = useCallback(() => {
         onClose?.()
         setIsDialogOpen(false)

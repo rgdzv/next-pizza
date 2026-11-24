@@ -3,8 +3,8 @@ import { Fragment } from 'react'
 import { CloseButton } from '@headlessui/react'
 import { PopoverElement, CustomButton } from 'shared/ui'
 import { ArrowDownIcon, ArrowsUpDownIcon, ArrowUpIcon } from 'shared/assets'
-import { useSort } from '../../lib/hooks/useSort'
-import { SORTLIST } from './lib/const/sortList'
+import { SORTLIST } from '../lib/const/sortList'
+import { useSort } from '../../../lib/hooks/useSort'
 import type { FC } from 'react'
 
 export const SortPizzas: FC = () => {

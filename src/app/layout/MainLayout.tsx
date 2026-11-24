@@ -1,5 +1,5 @@
 'use client'
-import { Providers } from 'features/Providers'
+import { Providers } from '../providers'
 import type { FC, ReactNode } from 'react'
 
 interface MainLayoutProps {
