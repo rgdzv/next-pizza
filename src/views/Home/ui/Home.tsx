@@ -1,6 +1,7 @@
 'use client'
 import { Filters } from 'widgets/Filters'
-import { HeaderContainer, PizzasContainer } from 'widgets/Containers'
+import { HeaderContainer } from '../containers/HeaderContainer'
+import { PizzasContainer } from '../containers/PizzasContainer'
 import styles from './Home.module.scss'
 import type { FC } from 'react'
 

@@ -1,7 +1,8 @@
 'use client'
+import { Header } from 'widgets/Header'
+import { Basket } from 'widgets/Basket'
 import { useDialog } from 'shared/ui'
-import { Header } from '../../Header'
-import { Basket } from '../../Basket'
+
 import type { FC } from 'react'
 
 export const HeaderContainer: FC = () => {
