@@ -1,19 +1,11 @@
-export const productDeclension = (number: number) => {
-    const absNumber = Math.abs(number)
-    const lastTwoDigits = absNumber % 100
-    const lastDigit = absNumber % 10
-    const turnedToString = absNumber.toString()
+const ruPlural = new Intl.PluralRules('ru')
 
-    const forms = ['товар', 'товара', 'товаров']
-
-    const formIndex =
-        lastTwoDigits >= 11 && lastTwoDigits <= 14
-            ? 2
-            : lastDigit === 1
-              ? 0
-              : lastDigit >= 2 && lastDigit <= 4
-                ? 1
-                : 2
-
-    return `${turnedToString} ${forms[formIndex]}`
+const FORMS: Record<string, string> = {
+    one: 'товар',
+    few: 'товара',
+    many: 'товаров',
+    other: 'товара'
 }
+
+export const productDeclension = (number: number): string =>
+    `${String(number)} ${FORMS[ruPlural.select(number)] ?? FORMS.many}`
