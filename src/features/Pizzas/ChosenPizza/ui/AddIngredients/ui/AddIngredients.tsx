@@ -41,15 +41,25 @@ export const AddIngredients: FC = () => {
 
     const skeleton = getSkeleton('extraIngredientSkeleton', 6)
 
-    const extraIngredientsCondition = isAddonsLoading ? (
-        <div className={styles.pizzaAddIngredients}>{skeleton}</div>
-    ) : extraIngredientsError ? (
-        <div className={styles.pizzaAddIngredientsError}>
-            {extraIngredientsError}
-        </div>
-    ) : (
-        <div className={styles.pizzaAddIngredients}>{finalIngredients}</div>
-    )
+    if (isAddonsLoading) {
+        return <div className={styles.pizzaAddIngredients}>{skeleton}</div>
+    }
+
+    if (extraIngredientsError) {
+        return (
+            <div className={styles.pizzaAddIngredientsError}>
+                {extraIngredientsError}
+            </div>
+        )
+    }
+
+    if (!finalIngredients?.length) {
+        return (
+            <div className={styles.pizzaAddIngredientsError}>
+                Ингредиенты не найдены!
+            </div>
+        )
+    }
 
     return (
         <div
@@ -59,7 +69,7 @@ export const AddIngredients: FC = () => {
             <span className={styles.pizzaInfoAddIngredientsTitle}>
                 Добавить по вкусу
             </span>
-            {extraIngredientsCondition}
+            <div className={styles.pizzaAddIngredients}>{finalIngredients}</div>
         </div>
     )
 }
