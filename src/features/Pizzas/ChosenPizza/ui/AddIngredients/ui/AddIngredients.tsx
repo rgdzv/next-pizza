@@ -42,12 +42,22 @@ export const AddIngredients: FC = () => {
     const skeleton = getSkeleton('extraIngredientSkeleton', 6)
 
     if (isAddonsLoading) {
-        return <div className={styles.pizzaAddIngredients}>{skeleton}</div>
+        return (
+            <div
+                className={styles.pizzaAddIngredients}
+                data-testid='ingredients-loading'
+            >
+                {skeleton}
+            </div>
+        )
     }
 
     if (extraIngredientsError) {
         return (
-            <div className={styles.pizzaAddIngredientsError}>
+            <div
+                className={styles.pizzaAddIngredientsError}
+                data-testid='ingredients-error'
+            >
                 {extraIngredientsError}
             </div>
         )
