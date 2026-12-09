@@ -49,8 +49,8 @@ describe('AddIngredients', () => {
         mockedUseSizeType.mockReturnValue({
             pizzaSize: 30,
             pizzaType: 'traditional',
-            setPizzaSize: () => {},
-            setPizzaType: () => {}
+            setPizzaSize: jest.fn(),
+            setPizzaType: jest.fn()
         })
     })
 
@@ -140,8 +140,8 @@ describe('AddIngredients', () => {
         mockedUseSizeType.mockReturnValue({
             pizzaSize: 35,
             pizzaType: 'traditional',
-            setPizzaSize: () => {},
-            setPizzaType: () => {}
+            setPizzaSize: jest.fn(),
+            setPizzaType: jest.fn()
         })
 
         mockedUseExtraIngredients.mockReturnValue({

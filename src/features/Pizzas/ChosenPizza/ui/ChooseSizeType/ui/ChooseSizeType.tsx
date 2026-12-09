@@ -65,11 +65,17 @@ export const ChooseSizeType: FC = () => {
             data-testid='choose-size-type'
         >
             <div className={styles.size}>
-                <div className={backLayoutSizeClassName}></div>
+                <div
+                    className={backLayoutSizeClassName}
+                    data-testid='layout-size'
+                ></div>
                 {sizes}
             </div>
             <div className={styles.type}>
-                <div className={backLayoutTypeClassName}></div>
+                <div
+                    className={backLayoutTypeClassName}
+                    data-testid='layout-type'
+                ></div>
                 {types}
             </div>
         </div>
