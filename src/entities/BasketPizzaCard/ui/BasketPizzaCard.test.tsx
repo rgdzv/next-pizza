@@ -7,10 +7,10 @@ const basketPizzaMock: BasketPizza = {
     id: '1',
     imgSrc: 'https://media.dodostatic.net/image/r:584x584/019a10a0c9ab792190a97768688bc6e9.jpg',
     title: 'Терьяки',
-    size: '30',
+    size: 30,
     type: 'thin',
     price: 750,
-    weight: '600',
+    weight: 600,
     count: 1,
     totalPriceForCount: 750,
     ingredients: ['пряная говядина', 'зеленый перец']

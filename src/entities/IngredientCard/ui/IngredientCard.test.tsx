@@ -6,7 +6,7 @@ const ingredientMock = {
     id: '1',
     name: 'Пряная говядина',
     src: 'https://test.com/img',
-    price: '150'
+    price: 150
 }
 
 describe('IngredientCard', () => {

@@ -34,6 +34,7 @@ export const SortPizzas: FC = () => {
                             handleChangeOrder('asc')
                         }}
                         data-active={isAscActive}
+                        aria-label={`Сортировать ${item.name} по возрастанию`}
                     >
                         <ArrowUpIcon title='По возрастанию' />
                     </CustomButton>
@@ -45,6 +46,7 @@ export const SortPizzas: FC = () => {
                             handleChangeOrder('desc')
                         }}
                         data-active={isDescActive}
+                        aria-label={`Сортировать ${item.name} по убыванию`}
                     >
                         <ArrowDownIcon title='По убыванию' />
                     </CustomButton>
