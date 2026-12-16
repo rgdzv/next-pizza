@@ -72,6 +72,7 @@ export const Basket: FC<BasketPropsInterface> = ({
             dialogRef={dialogRef}
             onClick={onBackdropClick}
             variant='sidebar'
+            data-testid='basket'
         >
             {showBasketPizzasCondition}
             <CustomButton variant='close' onClick={closeDialog}>

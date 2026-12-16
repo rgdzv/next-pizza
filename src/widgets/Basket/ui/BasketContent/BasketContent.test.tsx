@@ -3,9 +3,9 @@ import { userEvent } from '@testing-library/user-event'
 import { BasketContent } from './BasketContent'
 
 describe('BasketContent', () => {
-    test('render', () => {
-        const handleRemove = jest.fn()
+    const handleRemove = jest.fn()
 
+    test('render', () => {
         render(
             <BasketContent
                 basketPizzasLength='5'
@@ -21,7 +21,6 @@ describe('BasketContent', () => {
 
     test('handleRemove is launched correctly after click', async () => {
         const user = userEvent.setup()
-        const handleRemove = jest.fn()
 
         render(
             <BasketContent
