@@ -15,9 +15,12 @@ export const ThemeSwitcher = () => {
 
     const iconCondition =
         theme === 'dark' ? (
-            <DarkThemeIcon title='Темная тема' />
+            <DarkThemeIcon title='Темная тема' data-testid='light-theme-icon' />
         ) : (
-            <LightThemeIcon title='Светлая тема' />
+            <LightThemeIcon
+                title='Светлая тема'
+                data-testid='dark-theme-icon'
+            />
         )
 
     useEffect(() => {
