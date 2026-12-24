@@ -4,11 +4,13 @@ import { PizzasStoreProvider } from 'features/Pizzas/AllPizzas'
 import { Header } from './Header'
 
 describe('Header', () => {
+    const openDialog = jest.fn()
+
     test('render', () => {
         render(
             <PizzasStoreProvider>
                 <BasketPizzaStoreProvider>
-                    <Header openDialog={jest.fn()} />
+                    <Header openDialog={openDialog} />
                 </BasketPizzaStoreProvider>
             </PizzasStoreProvider>
         )

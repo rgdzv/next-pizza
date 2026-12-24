@@ -22,6 +22,7 @@ describe('Image', () => {
         expect(image).toHaveAttribute('alt', 'example')
         expect(image).toHaveAttribute('sizes', '100px 100px')
     })
+
     test('image without sizes prop', () => {
         render(<CustomImage variant='pizzaCard' src='/example' alt='example' />)
 
